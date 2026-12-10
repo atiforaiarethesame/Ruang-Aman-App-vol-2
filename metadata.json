@@ -1,0 +1,6 @@
+{
+  "name": "RUANG AMAN — Berani Melapor, Aman dalam Penanganan",
+  "description": "Landing page resmi RUANG AMAN, platform layanan pelaporan dan pemantauan kasus perundungan di lingkungan sekolah SMP dan SMA yang dikelola oleh lembaga independen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
