@@ -1,5 +1,11 @@
 export const APP_URL = 'https://ruang-aman-app.vercel.app/';
 
+export const CONTACT_INFO = {
+  email: 'ruangamanteams@gmail.com',
+  phoneDisplay: '+62 81401751985',
+  phoneHref: 'tel:+6281401751985',
+} as const;
+
 export interface ProblemItem {
   number: string;
   title: string;
@@ -30,6 +36,7 @@ export const NAV_LINKS = [
   { label: 'Fitur', href: '#fitur' },
   { label: 'Tampilan', href: '#tampilan' },
   { label: 'Cara Pakai', href: '#cara-pakai' },
+  { label: 'Kontak', href: '#kontak' },
 ] as const;
 
 export const SUPPORTED_CATEGORIES = [
