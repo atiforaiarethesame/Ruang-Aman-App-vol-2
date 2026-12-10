@@ -2,6 +2,7 @@
 
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Outfit", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
@@ -12,7 +13,7 @@
   }
 
   body {
-    background-color: #f5f7f6;
+    background-color: #f6f8f7;
     color: #20332d;
   }
 
@@ -30,7 +31,38 @@
   }
 }
 
+.font-display {
+  font-family: var(--font-display);
+}
+
 .font-mono-tabular {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
+}
+
+.genz-canvas-bg {
+  background-color: #f5f7f6;
+  background-image:
+    radial-gradient(at 8% 4%, rgba(233, 247, 240, 0.95) 0, transparent 48%),
+    radial-gradient(at 92% 8%, rgba(239, 234, 254, 0.72) 0, transparent 42%),
+    radial-gradient(at 85% 92%, rgba(254, 243, 199, 0.55) 0, transparent 45%);
+}
+
+.genz-pop-btn {
+  border: 2px solid #20332d;
+  box-shadow: 0 4px #20332d;
+  transition:
+    transform 0.14s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.14s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.14s;
+}
+
+.genz-pop-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px #20332d;
+}
+
+.genz-pop-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #20332d;
 }

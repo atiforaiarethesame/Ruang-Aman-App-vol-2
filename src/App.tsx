@@ -13,7 +13,7 @@ import { ProblemAndFeatures } from './components/ProblemAndFeatures';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#F5F7F6] text-[#20332D] flex flex-col">
+    <div className="genz-canvas-bg min-h-screen text-[#20332D] flex flex-col">
       <Navbar />
       <main className="flex-1">
         <HeroSection />
